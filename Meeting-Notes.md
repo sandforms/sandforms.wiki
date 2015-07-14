@@ -1,3 +1,8 @@
+# July 20 (or 21?)
+
+- [ ] Sand Up! Check in on in-progress cards, anything to share? any blockers?
+- [ ] Check in on Github and Trello access
+
 # July 13, Hopes and Fears, Early Tech Discussion, Early Design Thinking
 
 Hopes / Fears
