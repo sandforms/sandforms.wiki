@@ -28,7 +28,7 @@ Public domain?
 Product with Tony
 
 ![Hopes](https://cloud.githubusercontent.com/assets/1058938/8681777/4e82d1b0-2a1e-11e5-8cb9-4e0afb7e7475.JPG)
-![Fears](https://cloud.githubusercontent.com/assets/1058938/8681976/67691792-2a1f-11e5-8b91-727b51b65b11.JPG)
+![Fears](https://cloud.githubusercontent.com/assets/1058938/8682021/94ed2370-2a1f-11e5-8959-7e4f65d78fc4.JPG)
 
 # July 8, First Meeting
 
