@@ -1,3 +1,5 @@
 Welcome to the sandforms wiki!
 
 [[Subject Matter Experts]] - We will be going to these people to solidify requirements guide us on design decisions
+
+[[Meeting Notes]] - Agendas for upcoming meetings and notes from past ones
