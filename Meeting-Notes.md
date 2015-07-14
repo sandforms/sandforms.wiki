@@ -1,5 +1,6 @@
 # July 20 (or 21?)
 
+- [ ] Anyone want to be a scribe?
 - [ ] Sand Up! Check in on in-progress cards, anything to share? any blockers?
 - [ ] Check in on Github and Trello access
 
