@@ -8,18 +8,18 @@ Share findings on Sandstorm
 
 Share findings on Meteor
 
-Meteor/Polymer
-  does not work out of the box
-  https://github.com/ecwyne/meteor-polymer
-  there is a branch for Polymer 1.0
-  may have to be an either or
-  pros/cons
-    meteor
-      don’t have to tackle sandstorm-files during build
-      collaborative editing could be almost free
-    polymer
-      style is good out of the box
-      would make client validation easy
+- Meteor/Polymer
+  - does not work out of the box
+  - https://github.com/ecwyne/meteor-polymer
+  - there is a branch for Polymer 1.0
+  - may have to be an either or
+  - pros/cons
+    - meteor
+      - don’t have to tackle sandstorm-files during build
+      - collaborative editing could be almost free
+    - polymer
+      - style is good out of the box
+      - would make client validation easy
 
 License Discussion
 MIT License, simple and open
