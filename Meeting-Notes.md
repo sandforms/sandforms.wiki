@@ -1,0 +1,77 @@
+# July 13, Hopes and Fears, Early Tech Discussion, Early Design Thinking
+
+Hopes / Fears
+
+Invite everyone to github org
+
+Share findings on Sandstorm
+
+Share findings on Meteor
+
+Meteor/Polymer
+  does not work out of the box
+  https://github.com/ecwyne/meteor-polymer
+  there is a branch for Polymer 1.0
+  may have to be an either or
+  pros/cons
+    meteor
+      don’t have to tackle sandstorm-files during build
+      collaborative editing could be almost free
+    polymer
+      style is good out of the box
+      would make client validation easy
+
+License Discussion
+MIT License, simple and open
+Public domain?
+
+Product with Tony
+
+# July 8, First Meeting
+
+Objective: to contribute to a “forms” component of Sandstorm that could serve as an alternative to Google forms 
+
+Estimated amount of work: seems just about right for 3 ish months!
+
+Leadership team: In addition to Jack and Rosalie, ideally includes an XD and a product person
+
+Users: Rae as a persona, along with others in the office (to make it as universally user-friendly as possible)
+
+Goals for tomorrow: 
+-Identify meeting days and times (hack nights)
+- set up groups to take on a few tasks 
+-Start thinking about how best to use Thursday June 30 night (in the new office!)
+
+- Intro to Sandstorm
+  - Involvement so far
+  - Hacker slides
+  - Hack nights
+  - Library freedom project
+- App to build: Forms (unless anyone strongly objects)
+- Will Rae be our customer?
+- Roadmap
+  - Project management system (Trello?)
+  - Next steps
+- Schedule next meeting
+- Questions
+
+NOTES
+
+intros and why am I here
+
+Nathan
+- interest in security
+- interested in finding out what Sandstorm is
+Yakira
+- like self hosting but don’t want to spend time configuring
+- make it more secure than google!
+Ashley
+- into p3
+Max
+- into p3
+Tony
+- use web development to amplify efforts of people doing social justice work
+Rosalie
+- cool to be around people who are activated by privacy and security
+Chandni
+- we all sign our lives away to third parties without reading TOS
