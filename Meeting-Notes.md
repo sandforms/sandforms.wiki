@@ -1,8 +1,19 @@
 # July 20 (or 21?)
 
-- [ ] Anyone want to be a scribe?
 - [ ] Sand Up! Check in on in-progress cards, anything to share? any blockers?
+* Tony/Rosalie/Tamara: Worked on User Journey over lunch solidifying our assumptions about the way the user wants to interact with Sandforms. Wireframes were put on hold to be worked on as a group
+* Chadni/Jack: Researched who has access to Sandforms and what systems it can be run on (Mac, Windows, Linux = a-okay!) Did research about user login/session handling by Sandstorm
+* Jack: Addressed pull request rituals. Contemplated testing frameworks (Mochajs or Jasmine. Let it be known if you have a preference)
+* Yakira/Nathan: Poked into Meteor/Polymer integration and found it may not be sustainable. (Polymer is still very new, plus it's by google). Looked into other options for web components, as doing all the UI sounds exhausting
+* Max: Needs to be added to github to finish setting up pipeline. Getting his id to Jack soon.
 - [ ] Check in on Github and Trello access
+- [ ] Other Discussion
+* We interviewed Alison! Fuze recordings to be available soon
+* To use or not use MongoDB? Nothing conclusive here
+* Which UX library/framework should we use, if not Polymer?
+* How does the session information and user data get to our apps through Sandstorm? Magic! Just kidding. Technically it's through Cap'n Proto, but the easiest answer is it's safely managed for us. 
+
+- [ ] Hacking gathering Thursday night!
 
 # July 13, Hopes and Fears, Early Tech Discussion, Early Design Thinking
 
