@@ -7,3 +7,5 @@ Welcome to the sandforms wiki!
 [[Forms Domain/Data Contract]] - Domain and Data Contract 
 
 [[Active Technologies List]] - Technologies currently being used in the project
+
+[[Lexicon of Terminology]] - List of terms used to communicate ideas and talk about project
