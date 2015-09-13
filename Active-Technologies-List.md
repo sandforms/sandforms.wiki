@@ -11,6 +11,6 @@ This is a list of the current technologies and frameworks being used in the proj
 * [kenton:accounts](https://github.com/sandstorm-io/meteor-accounts-sandstorm)
 
 ## **Testing**
-* [Mocha](http://mochajs.org/)
-* [Chai](http://chaijs.com/)
-* [Sinon](http://sinonjs.org/)
+* [Jasmine](http://jasmine.github.io/)
+* [Meteor Jasmine](https://github.com/Sanjo/meteor-jasmine)
+* [Velocity](https://github.com/meteor-velocity/velocity)
