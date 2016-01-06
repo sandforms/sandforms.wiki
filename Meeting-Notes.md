@@ -1,3 +1,76 @@
+# December 9
+### What went well
+- Release
+  - We did our first release! yay!
+  - Working product
+  - We have a positive review on the app store!
+- Onboarding
+  - Trello board seemed to be a good point of entry for context
+  - awesome README to help people join and contribute
+  - easy to get SandStorm account
+- Practices and patterns
+  - Commit norms
+  - meeting regularly
+- Contributing
+  - Being encouraged to contribute has been great
+  - Great committment of Sandformers
+  - Continue to have lots of participants
+- Meteor is getting less painful
+
+### What needs improvement
+- Product Vision
+  - I never have a cohesive vision for how my card fits with other work being done
+  - What are our priority cards?
+    - "getting it out there"
+    - making SandForms more usable
+    - security features
+  - More up front design involvement and focus on usability
+  - Ways to make our value proposition clear
+    - some impromptu brainstorming:
+      - "protecting individual"
+      - "empowering people"
+      - "control/own your own data"
+      - "share/voice your opinion without fear"
+      - "helping under-served people use alternative means to communicate that are accessible"
+      - "truly user-oriented project"
+- Path to get the word out about SandForms
+- CSS/Materialize
+  - how do we refactor CSS?
+- Knowledge Sharing
+  - people solo-ing on unknown tasks
+  - Jack has been soloing too much
+  - low comms activity
+  - putting people on cards without telling them
+- Documentation
+  - Dev docs for contributing are sparse. got better idea of how to work by pairing
+  - cards feel vague
+- Better attendance at Hack Nights
+- CI Pipeline
+
+### Open Questions
+- Are we considering anonymous polling?
+- Forks or direct commit access?
+- Do we have competition?
+- Do you feel confident committing code?
+- What's our testing strategy / current situation?
+- Does our organization of Trello need some grooming? Why are there so many Trello columns?
+- What is the definition of success for 1st release and future releases?
+- How often are the releases? Who says what goes into a release?
+  - desire for shorter sprints with a clearer direction
+
+### Action Items
+- Someone to become a SME in Meteor and Sandstorm besides Jack
+- Jack will find a pair every time he wants to code :)
+- Nathan will clean up Trello
+- Regular check-ins every month:
+  - Showcase of what people are currently working on (doesn't matter if done or in progress)
+  - Retro
+- Getting forms into hands of users for testing (Valerie owns this)
+  - user testing
+  - user research
+  - deciding on problems we want to solve for our users and balancing this with the need/desire to be "feature complete"
+
+
 # July 20 (or 21?)
 
 - [ ] Sand Up! Check in on in-progress cards, anything to share? any blockers?
