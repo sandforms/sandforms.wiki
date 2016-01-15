@@ -1,3 +1,61 @@
+# Jan 14
+
+## Super-speedy-retro
+
+Chandni: OurWalmart could use a safe way for employees to submit feedback.
+
+We can tack as UX.. or maybe separately as "outreach". I think the latter
+
+Pam: the CSS refactor was accidentally pushed to master and resulted in crazy history and merge headaches
+
+We could change process slightly to always use pull requests, even if we are working as a pair and merge the pull request immediately. Maybe we can block commits to master other than github PRs?
+
+Action items:
+Jack: track OurWalmart as an org to reach out to
+Jack: see if we can prevent commits straight to master
+
+## Showcases
+
+### Pam: CSS Refactor
+
+* had to upgrade to Meteor 1.2 to use the materialize package
+* lots of css classes for positioning is a code smell, templates are much cleaner now
+* materialize is still used for style, but not for the layout
+* flexbox!
+* still needs to be merged and is blocking other development, Meteor 1.2 upgrade broke tests
+
+### Valarie (channeled through Jack): SimplySecure
+
+* [SimplySecure](https://simplysecure.org/) is an organization that helps free software security projects with usability
+* We submitted a request to them but haven't heard back yet
+* Their site is currently not loading CSS, oops (working again now!)
+
+### Tom+James (channeled though Jack): Prevent empty submit
+
+* Problem: we were getting empty submits
+* Solution: require at least one question to be answered when submitting a form
+* Yerusha: could we make it an "are you sure prompt?" Jack: we discussed it and decided to keep it simple, would be open to an "are you sure?" if there is any use-case for an empty prompt. This is a good user research question!
+* Good screenshot here: https://github.com/sandforms/sandforms/pull/38
+* Still needs a review and merge. Merge is blocked on CSS Refactor but review can happen. **Who can review this PR?**
+
+## What's next?
+
+The big feature: Second question type (text area). Mockups and write-up here: https://trello.com/c/73OUqg6o/117-add-text-area-question-type
+
+Also:
+
+* Some bug fixes from the last release (?)
+* Usability research (Valarie)
+* SandForms Tutorial (Yerusha, Monica, Kylie)
+
+## When can we release next?
+
+* Chandni: Let's shoot for the fourth friday at the end of Feb, that way we can show the office what progress we've made
+* Jack: Ah we also have a HOD coming up at the end of March. I think we can do this by the end of Feb though
+* End of Feb it is! Jack will create calendar event
+
+## 
+
 # December 9
 ### What went well
 - Release
