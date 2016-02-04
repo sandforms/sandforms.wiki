@@ -1,3 +1,8 @@
 We recently implemented a feature which allows you (as an [Owner](Lexicon of Terminology)) to specify if you want to make your [Prompts](Lexicon of Terminology) required for the [Responder](Lexicon of Terminology) to fill in before the submission.
 
-For the client side forms validation and display of the messages we used [verify.js](http://verifyjs.com/), and it uses [notify.js](https://notifyjs.com/) under the hood for the visual message.
+There are essentially two activities related to enable a "required prompt" feature implementation. 
+
+One is from the [Owner](Lexicon of Terminology) perspective to define which [Prompts](Lexicon of Terminology) will be required for [Responder](Lexicon of Terminology) to fill. The other activity is in the [Responder](Lexicon of Terminology) side
+For the client side forms validation we wanted use a framework instead of reinventing another validation framework for the 100th time. What we expected from the framework we were looking was:
+* Understand HTML form elements, so we wouldn't use jquery or such tools to reach to HTML elements and read their values to create an object model and validate that object model against the rules we again created 
+ to automatically undersaand display of the messages we used [verify.js](http://verifyjs.com/), and it uses [notify.js](https://notifyjs.com/) under the hood for the visual message.
