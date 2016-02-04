@@ -18,8 +18,10 @@ We evaluated many validation frameworks for this purpose starting obvious choice
 
 Although, JQuery Validation almost all satisfied our conditions, the Meteor distribution was glitchy and do not effectively worked out for us. One of the notable problems was the case error message not triggering validation rules for the rest of the form if first input's required condition met. When we debug we saw jquery validation's internal model was set correctly as to which elements valid which are not, but UI notification was not showing up or it didn't prevent form submit. We spent most of our time trying to make jquery validation work with our simple form, but at the end gave up and looked for alternatives.
 
-One of the interesting frameworks worth looking - as it is listed higher on the google search and seems to have the features we needed - was [Parsley](http://parsleyjs.org/). But we were quickly disillusioned when we saw the [simplest demo](http://parsleyjs.org/doc/examples/simple.html) in their official examples page was not working properly (just enter email and nothing else, and it says the form is valid, click validate again and this time it says invalid form, if you enter name but leave all other empty this time it complains about required fields, tested with Chrome v47).
+One of the interesting frameworks worth looking - as it is listed higher on the google search and seems to have the features we needed - was [Parsley](http://parsleyjs.org/). 
 
-![q](http://s27.postimg.org/gsnzpmmtf/Screen_Shot_2016_02_04_at_3_02_47_PM.png)
+![http://s27.postimg.org/gsnzpmmtf/Screen_Shot_2016_02_04_at_3_02_47_PM.png]
+
+But we were quickly disillusioned when we saw the [simplest demo](http://parsleyjs.org/doc/examples/simple.html) in their official examples page was not working properly (just enter email and nothing else, and it says the form is valid, click validate again and this time it says invalid form, if you enter name but leave all other empty this time it complains about required fields, tested with Chrome v47).
 
 At the end we found [verify.js](http://verifyjs.com/) for validation, and it uses [notify.js](https://notifyjs.com/) under the hood for the visual message.
