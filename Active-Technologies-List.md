@@ -5,6 +5,8 @@ This is a list of the current technologies and frameworks being used in the proj
 * [Sass](http://sass-lang.com/)
 * [jQuery](https://jquery.com) / [jQuery UI](http://jqueryui.com/)
 * [Materialize CSS](http://materializecss.com/)
+* [verify.js](http://www.verifyjs.com)
+* [notify.js](http://www.notify.com)
 
 ## **Backend**
 * [Meteor JS](https://www.meteor.com/)
