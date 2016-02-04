@@ -9,3 +9,5 @@ Welcome to the sandforms wiki!
 [[Active Technologies List]] - Technologies currently being used in the project
 
 [[Lexicon of Terminology]] - List of terms used to communicate ideas and talk about project
+
+[[Development Journal]] - Stories from the development team.
