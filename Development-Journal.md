@@ -1,1 +1,1 @@
-2016-02-04 [[Server Side Validation of Required fields]]
+2016-02-04 [[Implementing Required form fields in Meteor]]
