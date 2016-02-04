@@ -1,4 +1,4 @@
-1. **Pink Board **- https://trello.com/b/yNGiWc0R/twsf-sandstorm-initiative  
+1. **Pink Board** - https://trello.com/b/yNGiWc0R/twsf-sandstorm-initiative  
 We are making a pink board as a main development board. Only the prioritized items will go on to the pink board. 
 1. **Green Analysis Board** - https://trello.com/b/1Qy2MIc8/sandforms-analysis-board  
 The green board is for story backlogs and any items that need to make decisions on. 
