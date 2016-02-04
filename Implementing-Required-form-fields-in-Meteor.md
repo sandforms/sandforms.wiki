@@ -14,6 +14,13 @@ You need to list some prompts in the submission UI as required and then validate
 * Manage the UI interaction. Which means we won't be coding triggering the validation according to input element key presses or showing the validation error notifications or making them disappear when everything is in order. 
 * No need to support shared validation definitions between client and server side, as we have learned, in Meteor server side validation works differently and not necessarily usable out of the box with an object validation model approach. To go into details, most of the object validation frameworks offer validation within the object not supporting rule definitions crossing object boundaries, which was what we were trying to do (validate submission.response by looking at prompts.required).    
 
-For this purpose we first tried to implement popular [JQuery Validation Meteor](https://atmospherejs.com/themeteorchef/jquery-validation) package, unfortunately in vain. Although JQuery Validation almost all satisfied our conditions, the Meteor distribution was glitchy and do not effectively worked out for us. One of the notable problems was the case error message not triggering validation rules for the rest of the form if first input's required condition met. When we debug we saw its jquery validation's internal model set correctly as to which elements valid which are not although UI notification was not working or it doesn't preventing form from submitting.  
+We evaluated many validation frameworks for this purpose starting obvious choice [JQuery Validation Meteor package](https://atmospherejs.com/themeteorchef/jquery-validation). 
+
+Although, JQuery Validation almost all satisfied our conditions, the Meteor distribution was glitchy and do not effectively worked out for us. One of the notable problems was the case error message not triggering validation rules for the rest of the form if first input's required condition met. When we debug we saw jquery validation's internal model was set correctly as to which elements valid which are not, but UI notification was not showing up or it didn't prevent form submit. We spent most of our time trying to make jquery validation work with our simple form, but at the end gave up and looked for alternatives.
+
+One of the interesting options was [Parsley](http://parsleyjs.org/) as it is listed higher on the google search and seems to have the features we needed. But we were quickly disillusioned when we saw the [simplest demo](http://parsleyjs.org/doc/examples/simple.html) in their official examples page was not working properly (just enter email and nothing else, and it says the form is valid, if you enter name but leave all other empty this time it complains about required fields).
+
+ 
+
 
 At the end we used [verify.js](http://verifyjs.com/) for validation, and it uses [notify.js](https://notifyjs.com/) under the hood for the visual message.
