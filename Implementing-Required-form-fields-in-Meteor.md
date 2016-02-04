@@ -20,7 +20,7 @@ Although, JQuery Validation almost all satisfied our conditions, the Meteor dist
 
 One of the interesting frameworks worth looking - as it is listed higher on the google search and seems to have the features we needed - was [Parsley](http://parsleyjs.org/). 
 
-!(http://s27.postimg.org/gsnzpmmtf/Screen_Shot_2016_02_04_at_3_02_47_PM.png)
+![screenshot](http://s27.postimg.org/gsnzpmmtf/Screen_Shot_2016_02_04_at_3_02_47_PM.png)
 
 But we were quickly disillusioned when we saw the [simplest demo](http://parsleyjs.org/doc/examples/simple.html) in their official examples page was not working properly (just enter email and nothing else, and it says the form is valid, click validate again and this time it says invalid form, if you enter name but leave all other empty this time it complains about required fields, tested with Chrome v47).
 
