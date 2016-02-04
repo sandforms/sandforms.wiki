@@ -8,6 +8,6 @@ One is from the [Owner](Lexicon of Terminology) perspective to define which [Pro
 
 First part is easy to implement and test, just add a checkbox to the UI called "required" and save the value to Prompts collection in Mongo (using Meteor API). Second part is a little bit more involved than the first part.
 
-You need to list some prompts in the submission UI as required and then validate them and give error messages accordingly in the UI. For the client side forms validation we wanted use a framework instead of reinventing another validation framework for the [2,000,001]("https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=form+validation+library")st time. What we expected from such a framework was:
+You need to list some prompts in the submission UI as required and then validate them and give error messages accordingly in the UI. For the client side forms validation we wanted use a framework instead of reinventing another validation framework for the [2,000,001](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=form+validation+library)st time. What we expected from such a framework was:
 * Understand HTML form elements, so we wouldn't use jQuery or similar tools to reach to HTML elements and read their values to create an object model and validate that object model against the rules we again created 
  to automatically understand display of the messages we used [verify.js](http://verifyjs.com/), and it uses [notify.js](https://notifyjs.com/) under the hood for the visual message.
