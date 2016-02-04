@@ -8,4 +8,4 @@ The tech debt related items will be logged here.
 
 This is the initial initiatives. So any feedbacks and suggestions are welcome. 
 
-- Bonna Choi
+Bonna Choi
