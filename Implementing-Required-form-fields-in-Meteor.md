@@ -24,7 +24,7 @@ One of the interesting frameworks worth looking - as it is listed higher on the 
 
 But we were quickly disillusioned when we saw the [simplest demo](http://parsleyjs.org/doc/examples/simple.html) in their official examples page was not working properly (just enter email and nothing else, and it says the form is valid, click validate again and this time it says invalid form, if you enter name but leave all other empty this time it complains about required fields, tested with Chrome v47).
 
-At the end we found [verify.js](http://verifyjs.com/) out to be feasible for validation, and [notify.js](https://notifyjs.com/) under the hood for the visual message. verify.js is fairly easy to use and does not need you to implement much code on the JavaScript side. You can get away with just decorating your input elements with verify.js attributes and validation will work at the time of submit. The only thing we need to do to make verify work with Meteor's model of suppressing normal submit postback event is to make a call to verify's validation method on Meteor's own submit event handler:
+At the end we found [verify.js](http://verifyjs.com/) out to be feasible for validation, and [notify.js](https://notifyjs.com/) under the hood for the visual message. verify.js is fairly easy to use and does not need you to implement much code on the JavaScript side. You can get away with just decorating your input elements with verify.js attributes and validation will work at the time of submit. Then the only thing we need to do is make sure verify() method is called when page rendered by Meteor (normally, w/o Meteor, this is not needed):
 
     Template.submit.onRendered(function() {
        ...
