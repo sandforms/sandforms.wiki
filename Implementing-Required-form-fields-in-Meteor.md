@@ -33,4 +33,14 @@ At the end we found [verify.js](http://verifyjs.com/) out to be feasible for val
 
 We also wanted to customize the visual design of the validation notification box a little bit, we fell back to notify.js API and declared very lightweight and temporary default styles for our notification box and where it should appear relative to input message boxes. In the future we probably be changing these notification visual design with a more thematically compliant one.
 
-Second part of the submission validation was in the server-side. You should recognize thing becomes tricky when we talk about "server-side" in a Meteor application where you don't necessarily have visible boundaries between client and server. 
+Second part of the submission validation was in the server-side. You should recognize that things became tricky when we talk about "server-side" in a Meteor application where you don't necessarily have visible boundaries between client and server. That means we need to identify first, where we need to put the validation logic in JavaScript code, as we intended verify.js becomes useless in a non-HTML non-form context. The default way to make this happen in Meteor is using 'allow' or 'deny' functions of your Mongo collection object:
+
+    Submissions = new Mongo.Collection("submissions");
+
+    Submissions.allow({
+      insert: function() {
+        // implement validation and return boolean, below line accepts everything
+        return true;
+      }
+    });
+ 
