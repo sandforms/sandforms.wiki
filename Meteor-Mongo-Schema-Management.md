@@ -4,7 +4,7 @@ For the "Required Responses" story, we needed to change the structure of the Que
 ### Background: Meteor and MongoDB
 Meteor is fairly tightly coupled to MongoDB - that's the persistence layer that developers are expected to use, and so it's the choice that leads to the smallest amount of fighting the framework.
 
-#### Schemaless
+#### Schemalessness
 NoSQL databases like Mongo take pride in being "schemaless;" in other words, unlike an SQL database, a NoSQL database will typically accept a document of any structure into any collection.  This approach has advantages for flexibility, especially early in development of a feature, but there's no free lunch here:  If you don't control the structure of documents placed into the database, then your application must accept and deal with any kind of document coming back out - no less work than imposing schema on insert, and far more difficult to test/maintain.
 
 So we are left with two problems:  First, we must ensure that all inserts to a collection conform to the expected document structure.  And second, we must ensure that when the expected document structure changes, existing documents are modified to conform to that structure.
