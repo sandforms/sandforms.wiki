@@ -28,7 +28,9 @@ For the first problem, the solution is fairly simple:  The Mongo Collection obje
       }
     }
   }); 
-```
+```   
+A similar approach can be even more helpful for updates, as a malformed "update" request can easily corrupt the structure of the updated document.
+
 #### Maintaining Schema on Existing Documents
 For the second problem, we need a way to modify existing documents to conform to an expected newer specification.  In other words, we need migrations.
 
