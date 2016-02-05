@@ -37,7 +37,7 @@ At the end we found [verify.js](http://verifyjs.com/) out to be feasible for val
 We also wanted to customize the visual design of the validation notification box a little bit, we fell back to notify.js API and declared very lightweight and temporary default styles for our notification box and where it should appear relative to input message boxes. In the future we probably be changing these notification visual design with a more thematically compliant one.
 
 ### Server side validation
-Second part of the submission validation was in the server-side. You should recognize that things became tricky when we talk about "server-side" in a Meteor application where you don't necessarily have visible boundaries between client and server. That means we need to identify first, where we need to put the validation logic in JavaScript code, as we intended verify.js becomes useless in a non-HTML non-form context. The default way to make this happen in Meteor is using 'allow' or 'deny' functions of your Mongo collection object:
+Second part of the submission validation was in the server-side. You should recognize that things becomes tricky when we talk about "server-side" in a Meteor application where you don't necessarily have visible boundaries between client and server. That means we need to identify first, where we need to put the validation logic in JavaScript code, as we intended verify.js becomes useless in a non-HTML non-form context. The default way to make this happen in Meteor is using 'allow' or 'deny' functions of your Mongo collection object:
 
     Submissions = new Mongo.Collection("submissions");
 
@@ -47,4 +47,11 @@ Second part of the submission validation was in the server-side. You should reco
         return true;
       }
     });
+
+So what we did inside the allow was getting all prompts collection from Mongo (remember each SandStorm document is a contained application with its own database, so no worries about getting all prompts as what we were getting is just one sandstorm form's prompts) and then check for its required-ness and check if submission.responses collection have a corresponding response (with prompt id relation) and if it is populated. Easier to implement than describe. 
+
+As we are following the TDD approach, we wrote our Jasmine spec first with a failing test then implement the functionality in the allow block... but things didn't go as we expected. 
+
+(To be continued, tomorrow Feb 05)
+
  
