@@ -1,5 +1,5 @@
 ### Background: SandForms
-For the "Required Responses" story, we needed to change the structure of the Query object type - adding a boolean attribute "required."  This was a perfect opportunity to develop a strategy for managing changes to the object and object-document specification (what used to be called "schema").
+For the "Required Responses" story, we needed to change the structure of the Prompt object type - adding a boolean attribute "required."  This was a perfect opportunity to develop a strategy for managing changes to the object and object-document specification (what used to be called "schema").
 
 ### Background: Meteor and MongoDB
 Meteor is fairly tightly coupled to MongoDB - that's the persistence layer that developers are expected to use, and so it's the choice that leads to the smallest amount of fighting the framework.
