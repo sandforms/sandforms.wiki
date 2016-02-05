@@ -43,6 +43,28 @@ Meteor-migrations takes a high-level approach very similar to most popular relat
 `        Migrations.migrateTo('latest');`  
 It's logical to place the migrateTo call within a Meteor.startup() call, so that migrations are always run at application startup.
 
+#### Sample Migration
+Here's the migration which adds the boolean "required" property to all "prompts" documents.  It can be found in `sandforms/server/migrations/001_add_required_prompt.js`:
+```javascript
+Migrations.add({
+  version: 1,
+  up: function() {
+    Prompts.update(
+      {required: {$exists: false}},
+      {$set: {required: true}},
+      {multi: true}
+      );
+  },
+  down: function() {
+    Prompts.update(
+      {required: {$exists: true}},
+      {$unset: {required: ""}},
+      {multi: true}
+      );
+  }
+});
+```
+
 #### Locked Migrations
 If a migration throws an exception, then Meteor-Migrations places a lock on the migrations, to prevent further migration attempts.  The idea is, if an exception is thrown, then the schema may have been left in some intermediate or corrupted state, and manual inspection/repair may be necessary.  SandForms contains a rudimentary lock test which does not presently interrupt application startup:
 ```javascript
