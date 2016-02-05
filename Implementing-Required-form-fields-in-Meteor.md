@@ -10,7 +10,7 @@ First part is easy to implement and test, just add a checkbox to the UI called "
 
 You need to list some prompts in the submission UI as required and then validate them and give error messages accordingly in the UI. 
 
-## Client side validation
+### Client side validation
 For the client side forms validation we wanted use a framework instead of reinventing another validation framework for the [2,000,001](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=form+validation+library)st time. What we expected from such a framework was:
 * Understand interact with HTML form elements by itself, so we wouldn't use jQuery or similar tools to reach to HTML elements and read their values to create an object model and validate that object model against the rules we again created 
  to automatically understand display of the messages 
@@ -36,7 +36,7 @@ At the end we found [verify.js](http://verifyjs.com/) out to be feasible for val
 
 We also wanted to customize the visual design of the validation notification box a little bit, we fell back to notify.js API and declared very lightweight and temporary default styles for our notification box and where it should appear relative to input message boxes. In the future we probably be changing these notification visual design with a more thematically compliant one.
 
-## Server side validation
+### Server side validation
 Second part of the submission validation was in the server-side. You should recognize that things became tricky when we talk about "server-side" in a Meteor application where you don't necessarily have visible boundaries between client and server. That means we need to identify first, where we need to put the validation logic in JavaScript code, as we intended verify.js becomes useless in a non-HTML non-form context. The default way to make this happen in Meteor is using 'allow' or 'deny' functions of your Mongo collection object:
 
     Submissions = new Mongo.Collection("submissions");
