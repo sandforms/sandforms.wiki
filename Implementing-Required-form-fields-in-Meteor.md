@@ -83,19 +83,14 @@ We started to write an integration test on the server side (writing unit tests i
                 Prompts.insert(prompts[i]);
             }
 
-            console.log("Prompts after bulk insert...");
-            console.log(Prompts.find({}).fetch());
-
             var oldSubs = Submissions.find({});
             for (var i = 0; i < oldSubs.length; i++) {
                 Submissions.remove({
                     _id: oldSubs[i]._id
                 });
             }
-
         });
 
-        //    withNonOwner(function() {
         var submission = {
             sumissionId: "23423rg45g",
             responses: [{
@@ -116,17 +111,11 @@ We started to write an integration test on the server side (writing unit tests i
         });
 
         var subs = Submissions.find({}).fetch();
-        console.log("fetched submissions (" + subs.length + "):");
-        console.log(subs);
-
         var insertedSubmission = Submissions.find({
             sumissionId: "23423rg45g"
         }).fetch();
 
-        console.log(insertedSubmission);
-
         expect(insertedSubmission.length).toEqual(0);
-        // });
     })
 
     });
