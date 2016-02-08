@@ -121,7 +121,7 @@ We started to write an integration test on the server side (writing unit tests i
 
     });
  
-and we had the red, following TDD methodology. Then we implemented the code
+and we had the red. Following the TDD methodology, we proceeded to implement the passing code:
 
     // collections/submission.js
     Submissions.allow({
