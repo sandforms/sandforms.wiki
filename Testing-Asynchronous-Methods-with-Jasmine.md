@@ -1,5 +1,5 @@
 
-Our initial work on the "Required Form Fields" story (here) included an attempt to add server-side validation for answers to required questions.  On the first try, we got stuck because we could not get meaningful behavior out of our tests for the validation operation.
+Our initial work on the "Required Form Fields" story [[Implementing Required form fields in Meteor]] included an attempt to add server-side validation for answers to required questions.  On the first try, we got stuck because we could not get meaningful behavior out of our tests for the validation operation.
 
 After some more trial and error, we have a solution: Server-side data validation is working, and so are its tests.  Here are our latest findings:
 
@@ -9,11 +9,11 @@ Reference here: <http://docs.meteor.com/#/full/insert>
 Our unexpected behavior was due to test code proceeding before delete/insert/update operations were complete.  Fortunately, the collection objects support callbacks upon operation completion, and the Jasmine test methods provide an optional manual-completion operation which can be placed at the end of a callback and thus delay test execution until asynchronous methods have completed.
 Reference here: <http://jasmine.github.io/2.4/introduction.html#section-Asynchronous_Support>
 
-Here's an example test from Sandforms, with significant lines noted in comments:   
+Here's an example test from SandForms, with significant lines noted in comments:   
 
 ```javascript
   it("should accept submissions with required fields populated", 
-          function(done) {  // note the optional "done" callback
+          function(done) {  // note the optional "done" parameter
     var submission = {
       responses: [
       { promptId: 'id-1', text: '' }
