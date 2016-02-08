@@ -54,6 +54,7 @@ As we are following the TDD approach, we wrote our Jasmine spec first with a fai
 
 We started to write an integration test on the server side (writing unit tests in the server side are not currently supported by Meteor and Velocity), but after spending some time to diagnose the execution problems we had and because essentially our integration test was to hit all layers of the application anyway, we decided to carry the integration test to the client side for better debugging capabilities without any reasonable change: 
 
+    // tests/jasmine/client/integration/SubmissionsSpec.js
     describe("Client integration tests for Submissions", function() {
 
     it("should reject submissions with empty string in required fields", function() {
@@ -120,3 +121,20 @@ We started to write an integration test on the server side (writing unit tests i
 
     });
  
+and we had the red, following TDD methodology. Then we implemented the code
+
+    // collections/submission.js
+    Submissions.allow({
+      insert: function(userId, submission) {
+
+        var requiredPrompts = Prompts.find({$and: [{required: true}, {deleted: {$not: {$eq: true}}}]}).fetch();
+
+        var areAnyRequiredPromptsNotRespondedTo = requiredPrompts.some(function(prompt) {
+          return !submission.responses.some(function(response) {
+            return ((response.promptId === prompt._id) && (response.text !== ''));
+          }) 
+        });
+
+        return !areAnyRequiredPromptsNotRespondedTo;
+      }
+    });
