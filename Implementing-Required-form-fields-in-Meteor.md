@@ -25,7 +25,7 @@ One of the interesting frameworks worth looking - as it is listed higher on the 
 
 ![screenshot](http://s27.postimg.org/gsnzpmmtf/Screen_Shot_2016_02_04_at_3_02_47_PM.png)
 
-But we were quickly disillusioned when we saw the [simplest demo](http://parsleyjs.org/doc/examples/simple.html) in their official examples page was not working properly (just enter email and nothing else, and it says the form is valid, click validate again and this time it says invalid form, if you enter name but leave all other empty this time it complains about required fields, tested with Chrome v47).
+But we were quickly disillusioned when we saw the [simplest demo](http://parsleyjs.org/doc/examples/simple.html) in their official examples page was not working properly (just enter email and nothing else, and it says the form is valid, click validate again and this time it says invalid form, if you enter name but leave all other empty this time it complains about required fields, tested with Chrome v47 on OSX Yosemite).
 
 At the end we found [verify.js](http://verifyjs.com/) out to be feasible for validation, and [notify.js](https://notifyjs.com/) under the hood for the visual message. verify.js is fairly easy to use and does not need you to implement much code on the JavaScript side. You can get away with just decorating your input elements with verify.js attributes and validation will work at the time of submit. Then the only thing we need to do is make sure verify() method is called when page rendered by Meteor (normally, w/o Meteor, this is not needed):
 
@@ -52,6 +52,81 @@ So what we did inside the allow was getting all prompts collection from Mongo (r
 
 As we are following the TDD approach, we wrote our Jasmine spec first with a failing test then implement the functionality in the allow block... but things didn't go as we expected. 
 
-(To be continued, tomorrow Feb 05)
+We started write an integration test on the server side (writing unit tests in the server side are not currently supported by Meteor and Velocity), but after spending some time to diagnose the execution problems we had and because essentially our integration test was to hit all layers of the application we decided to carry the test to client side for better debugging capabilities without any reasonable change: 
 
+   describe("Client integration tests for Submissions", function() {
+
+    it("should reject submissions with empty string in required fields", function() {
+        withOwner(function() {
+            var oldPrompts = Prompts.find({}).fetch();
+            for (var i = 0; i < oldPrompts.length; i++) {
+                Prompts.remove({
+                    _id: oldPrompts[i]._id
+                });
+            }
+
+            var prompts = [{
+                _id: 'id-1',
+                text: 'name',
+                required: false
+            }, {
+                _id: 'id-2',
+                text: 'fav_food',
+                required: true
+            }, {
+                _id: 'id-3',
+                text: 'activity',
+                required: true
+            }];
+
+            for (var i = 0; i < prompts.length; i++) {
+                Prompts.insert(prompts[i]);
+            }
+
+            console.log("Prompts after bulk insert...");
+            console.log(Prompts.find({}).fetch());
+
+            var oldSubs = Submissions.find({});
+            for (var i = 0; i < oldSubs.length; i++) {
+                Submissions.remove({
+                    _id: oldSubs[i]._id
+                });
+            }
+
+        });
+
+        //    withNonOwner(function() {
+        var submission = {
+            sumissionId: "23423rg45g",
+            responses: [{
+                promptId: 'id-14534',
+                text: 'stuffs'
+            }, {
+                promptId: 'id-342342',
+                text: ''
+            }, {
+                promptId: 'id-3',
+                text: 'here'
+            }]
+        };
+
+        Submissions.insert(submission, function(error, result) {
+            console.log("result: " + result);
+            console.log("error: " + error);
+        });
+
+        var subs = Submissions.find({}).fetch();
+        console.log("fetched submissions (" + subs.length + "):");
+        console.log(subs);
+
+        var insertedSubmission = Submissions.find({
+            sumissionId: "23423rg45g"
+        }).fetch();
+
+        console.log(insertedSubmission);
+
+        expect(insertedSubmission.length).toEqual(0);
+        // });
+    })
+});
  
