@@ -138,3 +138,11 @@ and we had the red. Following the TDD methodology, we proceeded to implement the
         return !areAnyRequiredPromptsNotRespondedTo;
       }
     });
+
+The problem with the whole setting was although everything looks dandy, test never became green. When we manually tested, we saw that it was preventing empty fields from posting (we disabled client side validation before) but the test never became green. This is a hard to debug situation as I stated before, with Meteor server and client boundaries are hard to perceive and when you are testing with Velocity mirror instances comes into play.
+
+After spending a lot of time trying to solve the puzzle, we decided client side validation would be enough and there is no need to implement a server side required field validation at this time. We may need to address server side business and validation enforcement problem in the future for more crucial features that we are yet to tackle. 
+
+When that time comes, we will post another article about how we have solved that problem. 
+
+Michael & Berke pairing.
