@@ -76,10 +76,12 @@ If a migration throws an exception, then Meteor-Migrations places a lock on the 
     console.log('Migrations are not locked - proceeding');
   }
 ```
-If you encounter a locked migration (hopefully in a test!), the sequence to unlock is as follows:
+
+If you encounter a locked migration (hopefully in a test!), the sequence to unlock is as follows:  
+
 0. Fix your migration so it won't throw again ;)
 1. Launch meteor
-2. In a separate window, access Mongo via `meteor mongo`
+2. In a separate login session, access Mongo via `meteor mongo`
 3. If the lock is in the application database, `use mongo`.  Otherwise, `show databases` and select the database corresponding to the test instance that is locked.
 4. Unlock as follows: `db.migrations.update({}, {$set: {locked: false}})`
 5. Close the Mongo console with `exit`.
