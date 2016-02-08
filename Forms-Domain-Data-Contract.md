@@ -10,6 +10,7 @@ This is the way or information will be collected and stored. Please update as th
 * Template
 * Sequence Number
 * Created at
+* Required (boolean)
 
 ## Submissions
 * ID
