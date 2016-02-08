@@ -54,7 +54,7 @@ As we are following the TDD approach, we wrote our Jasmine spec first with a fai
 
 We started write an integration test on the server side (writing unit tests in the server side are not currently supported by Meteor and Velocity), but after spending some time to diagnose the execution problems we had and because essentially our integration test was to hit all layers of the application we decided to carry the test to client side for better debugging capabilities without any reasonable change: 
 
-   describe("Client integration tests for Submissions", function() {
+    describe("Client integration tests for Submissions", function() {
 
     it("should reject submissions with empty string in required fields", function() {
         withOwner(function() {
@@ -128,5 +128,6 @@ We started write an integration test on the server side (writing unit tests in t
         expect(insertedSubmission.length).toEqual(0);
         // });
     })
-});
+
+    });
  
