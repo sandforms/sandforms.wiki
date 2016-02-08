@@ -1,5 +1,5 @@
 
-Our initial work on the "Required Form Fields" story [[Implementing Required form fields in Meteor]] included an attempt to add server-side validation for answers to required questions.  On the first try, we got stuck because we could not get meaningful behavior out of our tests for the validation operation.
+Our initial work on the "Required Form Fields" story [[(here)|Implementing Required form fields in Meteor]] included an attempt to add server-side validation for answers to required questions.  On the first try, we got stuck because we could not get meaningful behavior out of our tests for the validation operation.
 
 After some more trial and error, we have a solution: Server-side data validation is working, and so are its tests.  Here are our latest findings:
 
@@ -36,7 +36,7 @@ Here's an example test from SandForms, with significant lines noted in comments:
 ```
 
 ### It's possible to add a static delay for async operations with no callback.
-There is also the case, especially when dealing with UI tests that address DOM objects, that an asynchronous method may not have a callback.  In those cases, it's possible to impose a static delay time using `setTimeout` along with `done` in order to let async operations with no callback complete before proceeding.  Here's an example from a toy experimental project:   
+There is also the case, for instance when dealing with UI tests that address DOM objects, that an asynchronous method may not offer a callback.  In those cases, it's possible to impose a static delay time using `setTimeout` along with `done` in order to let async operations with no callback complete before proceeding.  Here's an example from a toy experimental project:   
 
 ```javascript
   it("should store data submitted via the form and be able to retrieve it", function(done) {
