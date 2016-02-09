@@ -10,5 +10,5 @@ _Definition of **DONE**_
 # Include PO/PM, QA, UX for DesckCheck
 
 # Announce when Story is Signed Off for sense of team achievements
-** Use Slack for quick one sentence announcement (at least on 'active development' chat room)
-** UPDATE Trello 
+* Use Slack for quick one sentence announcement (at least on 'active development' chat room)
+* UPDATE Trello 
