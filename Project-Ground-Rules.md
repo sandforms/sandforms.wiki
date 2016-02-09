@@ -1,7 +1,7 @@
 _Definition of **DONE**_
 
 * Someone other than who developed the features 
-** should've tested the story
+* * should've tested the story
 ** reviewed codes and tests
 * Test and Sign off stories only on CI env??? 
 ** IN A DISCUSSION to see if we need to introduce 'SandForms Staging' environment which is integrated with SandStorm? perhaps?
