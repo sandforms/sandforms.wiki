@@ -3,8 +3,8 @@ Major means of Feedback on Stories
 * Log defects on Green Trello (analysis board) with 'defect' label
 
 General questions, quick announcement
-* Slack active development 
-* Slack general
+* Slack active development (only folks who are actively participating)
+* Slack general (folks casually participating or interested)
  
 Story Kickoff and Deskcheck
 * Include at least 1 BA (one business represent) and 1 Dev 
