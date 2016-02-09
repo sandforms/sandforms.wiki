@@ -146,3 +146,5 @@ After spending a lot of time trying to solve the puzzle, we decided client side 
 When that time comes, we will post another article about how we have solved that problem. 
 
 Michael & Berke pairing.
+
+We posted a [follow up](Testing-Asynchronous-Methods-with-Jasmine) on how to resolve testing issue about this story.
