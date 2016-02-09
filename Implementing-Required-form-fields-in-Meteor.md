@@ -1,4 +1,3 @@
-**WORK/POST IN PROGRESS**
 
 We recently implemented a feature which allows you (as an [Owner](Lexicon of Terminology)) to specify if you want to make your [Prompts](Lexicon of Terminology) required for the [Responder](Lexicon of Terminology) to fill in before the submission.
 
