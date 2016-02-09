@@ -1,4 +1,4 @@
-UPDATE: there is a follow up to this story [here](Testing-Asynchronous-Methods-with-Jasmine)  
+**UPDATE**: there is a follow up to this story [here](Testing-Asynchronous-Methods-with-Jasmine)  
  
 We recently implemented a feature which allows you (as an [Owner](Lexicon of Terminology)) to specify if you want to make your [Prompts](Lexicon of Terminology) required for the [Responder](Lexicon of Terminology) to fill in before the submission.
 
