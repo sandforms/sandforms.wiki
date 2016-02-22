@@ -12,6 +12,9 @@ Snap CI: https://snap-ci.com/sandforms/sandforms/branch/master
 
 CI Deployment: http://sandforms-ci.meteor.com/
 
+Project Ground Rules-1 (Definition of Done): https://github.com/sandforms/sandforms/wiki/Project-Ground-Rules-1----'definition-of-DONE'
+
+Project Ground Rule-2: https://github.com/sandforms/sandforms/wiki/Project-Ground-Rules-2---Communication--Feedback-on-Stories
 
 User Journey:
 As an activist Anne, I want to perform a survey with ease without ever exposing sensitive data.
