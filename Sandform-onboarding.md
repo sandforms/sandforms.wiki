@@ -1,6 +1,7 @@
 This is an ongoing document to help with onboarding:
 
 Sandforms is an open source forms application on the Sandstorm platform.
+
 User Journey:
 As an activist Anne, I want to perform a survey with ease without ever exposing sensitive data.
 
