@@ -1,4 +1,12 @@
-This is an ongoing document to help with onboarding 
+This is an ongoing document to help with onboarding:
+
+Sandforms is an open source forms application on the Sandstorm platform.
+User Journey:
+As an activist Anne, I want to perform a survey with ease without ever exposing sensitive data.
+
+Goals:
+Provide a safe place for users of Sandforms, eg. Activists
+Provide an alternative to google doc forms anyone
 
 Sandforms links:
 
@@ -15,10 +23,3 @@ CI Deployment: http://sandforms-ci.meteor.com/
 Project Ground Rules-1 (Definition of Done): https://github.com/sandforms/sandforms/wiki/Project-Ground-Rules-1----'definition-of-DONE'
 
 Project Ground Rule-2: https://github.com/sandforms/sandforms/wiki/Project-Ground-Rules-2---Communication--Feedback-on-Stories
-
-User Journey:
-As an activist Anne, I want to perform a survey with ease without ever exposing sensitive data.
-
-Goals:
-Provide a safe place for users of Sandforms, eg. Activists
-Provide an alternative to google doc forms anyone
