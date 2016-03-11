@@ -14,7 +14,7 @@ As an activist Anne, I want to perform a survey with ease without ever exposing 
 
 Goals:
 
--Provide a safe place for users of Sandforms, eg. Activists
+- Provide a safe place for users of Sandforms, eg. Activists
 - Provide an alternative to google doc forms anyone
 
 For information on setting up SandForms on your local box, follow instruction on the [readme](https://github.com/sandforms/sandforms) 
