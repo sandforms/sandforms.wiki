@@ -6,6 +6,8 @@ In order to install SandForms,
 - Install SandForms from the App Market
 - Start creating forms
 
+For information on setting up SandForms on your local box, follow instruction on the [readme](https://github.com/sandforms/sandforms) 
+
 Sandforms links:
 
 GitHub: https://github.com/sandforms/sandforms
@@ -27,5 +29,3 @@ Goals:
 
 - Provide a safe place for users of Sandforms, eg. Activists
 - Provide an alternative to google doc forms anyone
-
-For information on setting up SandForms on your local box, follow instruction on the [readme](https://github.com/sandforms/sandforms) 
